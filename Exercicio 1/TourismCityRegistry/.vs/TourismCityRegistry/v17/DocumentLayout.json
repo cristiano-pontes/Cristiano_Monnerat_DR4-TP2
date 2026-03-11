@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\crist\\source\\repos\\DR4_TP2\\TourismCityRegistry\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{11507470-91EB-49AA-8418-357ADD857BB1}|TourismCityRegistry.csproj|c:\\users\\crist\\source\\repos\\dr4_tp2\\tourismcityregistry\\pages\\citymanager\\createcity.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{11507470-91EB-49AA-8418-357ADD857BB1}|TourismCityRegistry.csproj|solutionrelative:pages\\citymanager\\createcity.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11507470-91EB-49AA-8418-357ADD857BB1}|TourismCityRegistry.csproj|c:\\users\\crist\\source\\repos\\dr4_tp2\\tourismcityregistry\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{11507470-91EB-49AA-8418-357ADD857BB1}|TourismCityRegistry.csproj|solutionrelative:pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11507470-91EB-49AA-8418-357ADD857BB1}|TourismCityRegistry.csproj|c:\\users\\crist\\source\\repos\\dr4_tp2\\tourismcityregistry\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11507470-91EB-49AA-8418-357ADD857BB1}|TourismCityRegistry.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11507470-91EB-49AA-8418-357ADD857BB1}|TourismCityRegistry.csproj|c:\\users\\crist\\source\\repos\\dr4_tp2\\tourismcityregistry\\pages\\citymanager\\createcity.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11507470-91EB-49AA-8418-357ADD857BB1}|TourismCityRegistry.csproj|solutionrelative:pages\\citymanager\\createcity.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\DR4_TP2\\TourismCityRegistry\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\DR4_TP2\\TourismCityRegistry\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Pages\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-09T23:38:28.035Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CreateCity.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\DR4_TP2\\TourismCityRegistry\\Pages\\CityManager\\CreateCity.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\CityManager\\CreateCity.cshtml.cs",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\DR4_TP2\\TourismCityRegistry\\Pages\\CityManager\\CreateCity.cshtml.cs",
+              "RelativeToolTip": "Pages\\CityManager\\CreateCity.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T17:22:36.564Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CreateCity.cshtml",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\DR4_TP2\\TourismCityRegistry\\Pages\\CityManager\\CreateCity.cshtml",
+              "RelativeDocumentMoniker": "Pages\\CityManager\\CreateCity.cshtml",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\DR4_TP2\\TourismCityRegistry\\Pages\\CityManager\\CreateCity.cshtml",
+              "RelativeToolTip": "Pages\\CityManager\\CreateCity.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAcwA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-09T17:20:48.061Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\DR4_TP2\\TourismCityRegistry\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\DR4_TP2\\TourismCityRegistry\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T17:18:52.882Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

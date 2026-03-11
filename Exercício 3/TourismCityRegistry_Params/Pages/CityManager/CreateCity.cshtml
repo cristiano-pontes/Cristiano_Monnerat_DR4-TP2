@@ -1,0 +1,32 @@
+﻿@page
+@model TourismCityRegistry_Params.Pages.CityManager.CreateCityModel
+
+@{
+    ViewData["Title"] = "Cadastrar cidade (com validação)";
+}
+
+<h1>Cadastrar cidade turística</h1>
+
+<form method="post">
+    <div asp-validation-summary="All" style="color:red;"></div>
+
+    <div>
+        <label asp-for="Input.CityName"></label>
+        <input asp-for="Input.CityName" />
+        <span asp-validation-for="Input.CityName" style="color:red;"></span>
+    </div>
+
+    <button type="submit">Enviar</button>
+</form>
+
+@if (Model.SubmittedCityName is not null)
+{
+    <hr />
+    <p><strong>Cidade cadastrada:</strong> @Model.SubmittedCityName</p>
+}
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

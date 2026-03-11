@@ -1,0 +1,39 @@
+﻿@page
+@model TourismCityRegistry_Params.Pages.CityManager.ViewNotesModel
+
+@{
+    ViewData["Title"] = "Visualizar notas";
+}
+
+<h1>Notas salvas</h1>
+
+@if (Model.NoteFiles.Count == 0)
+{
+    <p>Nenhuma nota encontrada em <strong>wwwroot/files</strong>.</p>
+}
+else
+{
+    <h2>Arquivos</h2>
+    <ul>
+        @foreach (var file in Model.NoteFiles)
+        {
+            <li>
+                <a asp-page="/CityManager/ViewNotes" asp-route-file="@file">
+                    Ver: @file
+                </a>
+                |
+                <a href="/files/@file" download>Baixar</a>
+            </li>
+        }
+    </ul>
+}
+
+@if (Model.SelectedFile is not null)
+{
+    <hr />
+    <h2>Conteúdo de: @Model.SelectedFile</h2>
+
+    <pre style="white-space: pre-wrap; border: 1px solid #ccc; padding: 12px;">
+    @Model.FileContent
+        </pre>
+}

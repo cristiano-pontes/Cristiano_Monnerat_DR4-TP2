@@ -1,0 +1,33 @@
+﻿@page
+@model TourismCityRegistry_Params.Pages.CityManager.CreateCityModel
+
+@{
+    ViewData["Title"] = "Cadastrar cidade (via parâmetro)";
+}
+
+<h1>Cadastrar cidade turística</h1>
+
+<form method="post">
+    <div>
+        <label for="cityName">Nome da cidade</label>
+        <input id="cityName" name="cityName" />
+    </div>
+
+    <button type="submit">Enviar</button>
+</form>
+
+@if (!ViewData.ModelState.IsValid)
+{
+    <div style="color: red;">
+        @foreach (var error in ViewData.ModelState.Values.SelectMany(v => v.Errors))
+        {
+            <div>@error.ErrorMessage</div>
+        }
+    </div>
+}
+
+@if (Model.SubmittedCityName is not null)
+{
+    <hr />
+    <p><strong>Cidade recebida via handler:</strong> @Model.SubmittedCityName</p>
+}

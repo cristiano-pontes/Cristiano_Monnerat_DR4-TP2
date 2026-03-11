@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\crist\\source\\repos\\DR4_TP2\\TourismCityRegistry_Params\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{ED8016A0-1F7B-4CA7-BA3F-0EADD5DB2F27}|TourismCityRegistry_Params.csproj|c:\\users\\crist\\source\\repos\\dr4_tp2\\tourismcityregistry_params\\pages\\citymanager\\createcountry.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ED8016A0-1F7B-4CA7-BA3F-0EADD5DB2F27}|TourismCityRegistry_Params.csproj|solutionrelative:pages\\citymanager\\createcountry.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED8016A0-1F7B-4CA7-BA3F-0EADD5DB2F27}|TourismCityRegistry_Params.csproj|c:\\users\\crist\\source\\repos\\dr4_tp2\\tourismcityregistry_params\\pages\\citymanager\\createcountry.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED8016A0-1F7B-4CA7-BA3F-0EADD5DB2F27}|TourismCityRegistry_Params.csproj|solutionrelative:pages\\citymanager\\createcountry.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CreateCountry.cshtml",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\DR4_TP2\\TourismCityRegistry_Params\\Pages\\CityManager\\CreateCountry.cshtml",
+              "RelativeDocumentMoniker": "Pages\\CityManager\\CreateCountry.cshtml",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\DR4_TP2\\TourismCityRegistry_Params\\Pages\\CityManager\\CreateCountry.cshtml*",
+              "RelativeToolTip": "Pages\\CityManager\\CreateCountry.cshtml*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-10T14:48:27.692Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CreateCountry.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\DR4_TP2\\TourismCityRegistry_Params\\Pages\\CityManager\\CreateCountry.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\CityManager\\CreateCountry.cshtml.cs",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\DR4_TP2\\TourismCityRegistry_Params\\Pages\\CityManager\\CreateCountry.cshtml.cs*",
+              "RelativeToolTip": "Pages\\CityManager\\CreateCountry.cshtml.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T14:46:09.856Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

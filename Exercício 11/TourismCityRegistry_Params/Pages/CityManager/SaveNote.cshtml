@@ -1,0 +1,34 @@
+﻿@page
+@model TourismCityRegistry_Params.Pages.CityManager.SaveNoteModel
+
+@{
+    ViewData["Title"] = "Salvar anotação";
+}
+
+<h1>Salvar anotação</h1>
+
+<form method="post">
+    <div asp-validation-summary="All" style="color:red;"></div>
+
+    <div>
+        <label asp-for="Input.Content">Texto</label><br />
+        <textarea asp-for="Input.Content" rows="8" cols="60"></textarea><br />
+        <span asp-validation-for="Input.Content" style="color:red;"></span>
+    </div>
+
+    <button type="submit">Salvar</button>
+</form>
+
+@if (Model.DownloadUrl is not null)
+{
+    <hr />
+    <p><strong>Anotação salva com sucesso.</strong></p>
+    <p>Arquivo: <strong>@Model.FileName</strong></p>
+    <p>
+        <a href="@Model.DownloadUrl" download>Baixar anotação</a>
+    </p>
+}
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

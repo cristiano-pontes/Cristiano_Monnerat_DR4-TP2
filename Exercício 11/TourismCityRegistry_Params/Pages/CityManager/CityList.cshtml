@@ -1,0 +1,15 @@
+﻿@page
+@model TourismCityRegistry_Params.Pages.CityManager.CityListModel
+
+<h1>Cidades</h1>
+
+<ul>
+    @foreach (var city in Model.Cities)
+    {
+        <li>
+            <a asp-page="/CityManager/CityDetails" asp-route-cityName="@city">
+                @city
+            </a>
+        </li>
+    }
+</ul>

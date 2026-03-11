@@ -1,0 +1,49 @@
+﻿@page
+@model TourismCityRegistry_Params.Pages.CityManager.CreateCountryModel
+
+@{
+    ViewData["Title"] = "Cadastrar múltiplos países";
+}
+
+<h1>Cadastrar múltiplos países</h1>
+
+<form method="post">
+    <div asp-validation-summary="All" style="color:red;"></div>
+
+    @for (var i = 0; i < 5; i++)
+    {
+        <fieldset style="margin-bottom: 12px; padding: 8px; border: 1px solid #ccc;">
+            <legend>País @(i + 1)</legend>
+
+            <div>
+                <label asp-for="Inputs[i].CountryName"></label>
+                <input asp-for="Inputs[i].CountryName" />
+                <span asp-validation-for="Inputs[i].CountryName" style="color:red;"></span>
+            </div>
+
+            <div>
+                <label asp-for="Inputs[i].CountryCode"></label>
+                <input asp-for="Inputs[i].CountryCode" />
+                <span asp-validation-for="Inputs[i].CountryCode" style="color:red;"></span>
+            </div>
+        </fieldset>
+    }
+
+    <button type="submit">Enviar</button>
+</form>
+
+@if (Model.CreatedCountries?.Count > 0)
+{
+    <hr />
+    <h2>Países submetidos</h2>
+    <ul>
+        @foreach (var c in Model.CreatedCountries)
+        {
+            <li>@c.CountryName (@c.CountryCode)</li>
+        }
+    </ul>
+}
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}
